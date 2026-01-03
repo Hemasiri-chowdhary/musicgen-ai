@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+.env
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Generated audio files
+backend/generated_music/*.wav
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+frontend/build/
+*.egg-info/
+dist/
